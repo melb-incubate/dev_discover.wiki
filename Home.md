@@ -7,6 +7,6 @@ High level method:
 1. Scrape articles from medical journals
 2. Use NLP to identify if an article calls for device development to progress research
 
-Similar project for reference: https://github.com/NLPatVCU/PaperScraper/tree/master/paperscraper/scraper
+Similar project for reference: https://github.com/NLPatVCU/PaperScraper/tree/master/paperscraper/
 
 Detailed method and roles:
