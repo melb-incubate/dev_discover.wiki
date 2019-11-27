@@ -5,4 +5,5 @@ Actions:
 * Opt for Python 3.7+ as development language of choice.
 * Decide on scope of project (more generally) - limit to pure NLP classification, clustering etc?
 * Potential avenues for tangential development?
+* Identify primary data source for text extraction.
 
